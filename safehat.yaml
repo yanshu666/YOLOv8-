@@ -1,0 +1,23 @@
+# 训练数据用于模型的训练
+train: D:\yolov8-safe\data\train\images\
+# 验证数据用于模型训练过程中的评估与参数调试
+val: D:\yolov8-safe\data\valid\images\
+# 测试数据用于模型完成训练后的测试
+test: D:\yolov8-safe\data\test\images\
+
+# number of class
+nc: 10
+
+# class names
+#names: ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9']
+#Hardhat - 安全帽
+#Mask - 口罩
+#No-Hardhat - 无安全帽 
+#No-Mask - 无口罩
+#No-Safety Vest - 无安全背心
+#Person - 人
+#Safety Cone - 安全锥 
+#Safety Vest - 安全背心
+#machinery - 机械(挖掘机)
+#vehicle - 车辆
+names: [Hardhat, Mask, No-Hardhat, No-Mask, No-Safety Vest, Person, Safety Cone, Safety Vest, machinery, vehicle]
